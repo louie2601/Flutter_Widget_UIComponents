@@ -1,0 +1,52 @@
+import 'package:flutter/material.dart';
+
+// Main function to run the app
+void main() => runApp(const MyApp());
+
+// MyApp is a stateless widget
+class MyApp extends StatelessWidget {
+  const MyApp({Key? key}) : super(key: key);
+
+  // Build method to create the widget tree
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+        
+      // Disable debug banner
+      debugShowCheckedModeBanner: false, 
+      home: Scaffold(
+        appBar: AppBar(
+          leading: const Icon(
+            Icons.menu,
+            
+            // Icon color
+            color: Color.fromARGB(255, 224, 6, 6), 
+          ), 
+          
+          // Menu icon on the left
+          
+          // Green background color for AppBar
+          backgroundColor: const Color.fromARGB(255, 3, 2, 77), 
+          title: const Text(
+            
+            // Title text
+            "Louie's App", 
+            
+            // Text style
+            style: TextStyle(color: Colors.white), 
+          ),
+        ), // AppBar
+        body: const Center(
+          child: Text(
+              
+            // Center text
+            "This is Stateless widget",
+            
+            // Text style
+            style: TextStyle(color: Colors.black, fontSize: 20), 
+          ),
+        ), // Center
+      ), // Scaffold
+    ); // MaterialApp
+  }
+}
